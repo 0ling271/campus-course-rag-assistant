@@ -60,3 +60,7 @@ pip install torch transformers accelerate
 ## 简历写法
 
 基于开源大模型与 RAG 实现课程知识问答系统，支持课程文档上传、知识库构建、相关片段检索、来源引用和可选 Qwen 小模型生成，降低模型幻觉并提升课程资料问答的可追溯性。
+
+## 开源许可证
+
+本项目使用 MIT License 开源。
